@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>WebSocket Demo</title>
+  <script src="https://cdn.jsdelivr.net/npm/sockjs-client/dist/sockjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/stompjs/lib/stomp.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="/css/style.css">
+
+</head>
+<body>
+
+<h2>Live Messages</h2>
+
+<div id="user-connection">
+    <input id="uname" placeholder="Type User Name"/>
+    <button type="button"  onclick="connect()">Connect</button>
+</div>
+
+
+<div style="display: none;" id="chat-box">
+    <input id="msg" placeholder="Type message"/>
+    <button type="button"  onclick="sendMessage()">Send</button>
+</div>
+
+<ul id="messages"></ul>
+
+<script src="/js/chat.js"></script>
+</body>
+</html>
