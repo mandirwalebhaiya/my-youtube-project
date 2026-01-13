@@ -83,3 +83,27 @@ button:hover {
   font-size: 14px;
   word-wrap: break-word;
 }
+
+/* ------------------ ONLINE USER LIST ------------------ */
+.user-list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    margin-top: 10px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    scrollbar-width: thin;      /* For modern browsers */
+}
+
+
+.online-user-item {
+    background: #0a2fff;
+    color: white  ;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 6px;
+    font-size: 14px;
+}
